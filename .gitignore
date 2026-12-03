@@ -1,0 +1,19 @@
+# Dependencias instaladas localmente
+/vendor/
+
+# Variables y configuración local
+/.env
+/.env.*
+!/.env.example
+
+# Archivos de registro y cobertura
+*.log
+/coverage/
+
+# Configuración local del editor
+/.idea/
+/.vscode/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
